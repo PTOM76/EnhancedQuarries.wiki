@@ -18,8 +18,8 @@
 ## 垂直層(Horizontal Layer)
 ![filler_horizontal_layer](https://user-images.githubusercontent.com/58260965/133931843-ddeb167b-1baf-4f46-be31-dcaffa231420.png)
 ## 床張り替え(Replace Floor)
-<br />
 ※不具合があります...
+<br />
 ![replace_floor](https://user-images.githubusercontent.com/58260965/133931840-75a4b0c2-8ef1-47d2-b2cc-03871d2da8ba.png)
 ## 積み上げ(Heap)
 ![tower](https://user-images.githubusercontent.com/58260965/133931842-1a00cc80-fa71-4fec-a510-6d69d396d8d7.png)
