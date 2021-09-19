@@ -13,3 +13,12 @@
 ![torch](https://user-images.githubusercontent.com/58260965/133913927-c368fcda-ff6c-4c2d-9544-d9f7730f3312.png)
 ## 壁(Wall)
 ![wall](https://user-images.githubusercontent.com/58260965/133913928-0dafa650-a105-4b42-abbc-872c48e13f70.png)
+## 垂直層(Vertical Layer)
+![filler_vertical_layer](https://user-images.githubusercontent.com/58260965/133931839-2848e950-6505-4834-8de8-0022a5d345da.png)
+## 垂直層(Horizontal Layer)
+![filler_horizontal_layer](https://user-images.githubusercontent.com/58260965/133931843-ddeb167b-1baf-4f46-be31-dcaffa231420.png)
+## 床張り替え(Replace Floor)
+※不具合があります...
+![replace_floor](https://user-images.githubusercontent.com/58260965/133931840-75a4b0c2-8ef1-47d2-b2cc-03871d2da8ba.png)
+## 積み上げ(Heap)
+![tower](https://user-images.githubusercontent.com/58260965/133931842-1a00cc80-fa71-4fec-a510-6d69d396d8d7.png)
