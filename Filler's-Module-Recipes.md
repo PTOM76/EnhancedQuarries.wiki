@@ -1,11 +1,5 @@
 フィラーのGUIの上のクラフトできるところに以下のように並べるとモジュールが作れます(※作業台ではありません)
-## 箱建設モジュール(Create Box Module)
-箱を建設することができる。
-<br />
-AkutoEngineの要素を参考にしたものです。
-<br />
-![box](https://user-images.githubusercontent.com/58260965/133913916-d6d174bc-0fd9-4e47-b48d-5d7c810fad78.png)
-## 削除(Delete)
+## 削除モジュール(Delete Module)
 指定範囲のブロックを**ドロップしない**で削除することができる。
 <br />
 AkutoEngine、本家の要素を参考にしたものです。
@@ -37,6 +31,12 @@ AkutoEngine、本家の要素を参考にしたものです。
 AkutoEngineの要素を参考にしたものです。
 <br />
 ![torch](https://user-images.githubusercontent.com/58260965/133913927-c368fcda-ff6c-4c2d-9544-d9f7730f3312.png)
+## 箱建設モジュール(Create Box Module)
+箱を建設することができる。
+<br />
+AkutoEngineの要素を参考にしたものです。
+<br />
+![box](https://user-images.githubusercontent.com/58260965/133913916-d6d174bc-0fd9-4e47-b48d-5d7c810fad78.png)
 ## 壁(Wall)
 壁を建設する。
 <br />
